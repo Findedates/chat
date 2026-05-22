@@ -15,6 +15,7 @@
   <div class="orb orb1"></div>
   <div class="orb orb2"></div>
   <div class="orb orb3"></div>
+  <div class="hearts-canvas" id="heartsCanvas"></div>
   <div class="hero-logo">
    <div class="logo-icon">💘</div>
    <div class="logo-text">Finde<span>DATES</span></div>
@@ -22,6 +23,114 @@
   <div class="badge">
    <div class="badge-dot"></div>
    Jetzt kostenlos anmelden
+  </div>
+  <div class="online-users-bar">
+   <div class="online-avatars">
+    <!-- Girl 1: rubia piel clara -->
+    <svg class="av av1" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="20" cy="20" r="20" fill="#c0392b"/>
+      <!-- cabello -->
+      <ellipse cx="20" cy="13" rx="10" ry="9" fill="#f5c842"/>
+      <rect x="10" y="13" width="4" height="10" rx="2" fill="#f5c842"/>
+      <rect x="26" y="13" width="4" height="10" rx="2" fill="#f5c842"/>
+      <!-- cara -->
+      <ellipse cx="20" cy="19" rx="8" ry="9" fill="#fde5c8"/>
+      <!-- ojos -->
+      <ellipse cx="17" cy="18" rx="1.4" ry="1.5" fill="#3a2010"/>
+      <ellipse cx="23" cy="18" rx="1.4" ry="1.5" fill="#3a2010"/>
+      <!-- boca -->
+      <path d="M17.5 22.5 Q20 24.5 22.5 22.5" stroke="#e05070" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <!-- cuello y hombros -->
+      <rect x="17" y="27" width="6" height="4" rx="2" fill="#fde5c8"/>
+      <ellipse cx="20" cy="32" rx="11" ry="5" fill="#e74c3c"/>
+    </svg>
+    <!-- Girl 2: morena cabello oscuro -->
+    <svg class="av av2" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="20" cy="20" r="20" fill="#8e2041"/>
+      <!-- cabello -->
+      <ellipse cx="20" cy="12" rx="10" ry="8" fill="#2c1a0e"/>
+      <rect x="10" y="12" width="3.5" height="12" rx="1.5" fill="#2c1a0e"/>
+      <rect x="26.5" y="12" width="3.5" height="12" rx="1.5" fill="#2c1a0e"/>
+      <!-- cara -->
+      <ellipse cx="20" cy="19" rx="8" ry="9" fill="#c68642"/>
+      <!-- ojos -->
+      <ellipse cx="17" cy="18" rx="1.4" ry="1.5" fill="#1a0a00"/>
+      <ellipse cx="23" cy="18" rx="1.4" ry="1.5" fill="#1a0a00"/>
+      <!-- boca -->
+      <path d="M17.5 22.5 Q20 24.5 22.5 22.5" stroke="#b03060" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <!-- cuello y hombros -->
+      <rect x="17" y="27" width="6" height="4" rx="2" fill="#c68642"/>
+      <ellipse cx="20" cy="32" rx="11" ry="5" fill="#c0392b"/>
+    </svg>
+    <!-- Girl 3: pelirroja piel clara -->
+    <svg class="av av3" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="20" cy="20" r="20" fill="#b5451b"/>
+      <!-- cabello ondulado -->
+      <ellipse cx="20" cy="11" rx="10" ry="8" fill="#c0392b"/>
+      <ellipse cx="11" cy="17" rx="4" ry="7" fill="#c0392b"/>
+      <ellipse cx="29" cy="17" rx="4" ry="7" fill="#c0392b"/>
+      <!-- cara -->
+      <ellipse cx="20" cy="19" rx="8" ry="9" fill="#ffe0c8"/>
+      <!-- ojos -->
+      <ellipse cx="17" cy="18" rx="1.4" ry="1.5" fill="#2d4a1e"/>
+      <ellipse cx="23" cy="18" rx="1.4" ry="1.5" fill="#2d4a1e"/>
+      <!-- pecas -->
+      <circle cx="15.5" cy="21" r="0.7" fill="#d4956a" opacity="0.7"/>
+      <circle cx="18" cy="22" r="0.7" fill="#d4956a" opacity="0.7"/>
+      <circle cx="22" cy="22" r="0.7" fill="#d4956a" opacity="0.7"/>
+      <circle cx="24.5" cy="21" r="0.7" fill="#d4956a" opacity="0.7"/>
+      <!-- boca -->
+      <path d="M17.5 22.8 Q20 25 22.5 22.8" stroke="#d4607a" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <!-- cuello y hombros -->
+      <rect x="17" y="27" width="6" height="4" rx="2" fill="#ffe0c8"/>
+      <ellipse cx="20" cy="32" rx="11" ry="5" fill="#e8500a"/>
+    </svg>
+    <!-- Girl 4: cabello negro liso piel dorada -->
+    <svg class="av av4" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="20" cy="20" r="20" fill="#6b1a35"/>
+      <!-- cabello liso largo -->
+      <ellipse cx="20" cy="11" rx="10" ry="8" fill="#1a1a1a"/>
+      <rect x="10" y="11" width="3.5" height="16" rx="1.5" fill="#1a1a1a"/>
+      <rect x="26.5" y="11" width="3.5" height="16" rx="1.5" fill="#1a1a1a"/>
+      <!-- cara -->
+      <ellipse cx="20" cy="19" rx="8" ry="9" fill="#e8b87a"/>
+      <!-- ojos almendrados -->
+      <ellipse cx="17" cy="18" rx="1.6" ry="1.3" fill="#1a0a00"/>
+      <ellipse cx="23" cy="18" rx="1.6" ry="1.3" fill="#1a0a00"/>
+      <!-- boca -->
+      <path d="M17.5 22.5 Q20 24.5 22.5 22.5" stroke="#c04060" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+      <!-- cuello y hombros -->
+      <rect x="17" y="27" width="6" height="4" rx="2" fill="#e8b87a"/>
+      <ellipse cx="20" cy="32" rx="11" ry="5" fill="#9b2b5a"/>
+    </svg>
+    <!-- Girl 5: castaña rizada -->
+    <svg class="av av5" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="20" cy="20" r="20" fill="#7a1a28"/>
+      <!-- cabello rizado voluminoso -->
+      <ellipse cx="20" cy="10" rx="11" ry="8" fill="#7a3b10"/>
+      <ellipse cx="11" cy="14" rx="5" ry="8" fill="#7a3b10"/>
+      <ellipse cx="29" cy="14" rx="5" ry="8" fill="#7a3b10"/>
+      <ellipse cx="20" cy="8" rx="8" ry="5" fill="#9b5020"/>
+      <!-- cara -->
+      <ellipse cx="20" cy="19" rx="8" ry="9" fill="#f0c8a0"/>
+      <!-- ojos -->
+      <ellipse cx="17" cy="18" rx="1.4" ry="1.5" fill="#3a2010"/>
+      <ellipse cx="23" cy="18" rx="1.4" ry="1.5" fill="#3a2010"/>
+      <!-- boca -->
+      <path d="M17.5 22.5 Q20 24.8 22.5 22.5" stroke="#d05070" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <!-- cuello y hombros -->
+      <rect x="17" y="27" width="6" height="4" rx="2" fill="#f0c8a0"/>
+      <ellipse cx="20" cy="32" rx="11" ry="5" fill="#c0243c"/>
+    </svg>
+   </div>
+   <div class="online-info">
+    <span class="online-count" id="onlineCount">12.351</span>
+    <span class="online-label">Singles jetzt online</span>
+   </div>
+   <div class="online-live">
+    <span class="live-dot"></span>
+    LIVE
+   </div>
   </div>
   <h1>Dein <em>perfektes</em><br>Date wartet&nbsp;auf dich</h1>
   <p>Tausende Singles in deiner Nähe suchen genau das, was du suchst. Registriere dich kostenlos und finde heute noch dein Match.</p>
@@ -70,23 +179,82 @@
       radial-gradient(ellipse 80% 60% at 50% 0%, rgba(232,41,74,0.35) 0%, transparent 70%),
       radial-gradient(ellipse 60% 50% at 80% 100%, rgba(212,168,83,0.2) 0%, transparent 60%),
       var(--dark);
+    animation: bgShift 12s ease-in-out infinite alternate;
+  }
+
+  @keyframes bgShift {
+    0%   { background-position: 50% 0%, 80% 100%; filter: brightness(1); }
+    50%  { background-position: 55% 10%, 70% 90%; filter: brightness(1.08); }
+    100% { background-position: 45% 5%, 85% 95%; filter: brightness(0.95); }
   }
 
   /* floating orbs */
   .orb {
     position: absolute;
     border-radius: 50%;
-    filter: blur(60px);
-    opacity: 0.4;
-    animation: float 8s ease-in-out infinite;
+    filter: blur(50px);
+    opacity: 0.25;
   }
-  .orb1 { width: 300px; height: 300px; background: var(--rose); top: -80px; left: -60px; animation-delay: 0s; }
-  .orb2 { width: 200px; height: 200px; background: var(--gold); bottom: 60px; right: -40px; animation-delay: 3s; }
-  .orb3 { width: 150px; height: 150px; background: var(--rose-light); top: 40%; left: 70%; animation-delay: 1.5s; }
+  .orb1 {
+    width: 480px; height: 480px;
+    background: var(--rose);
+    top: -120px; left: -100px;
+    animation: orbDrift1 10s ease-in-out infinite;
+  }
+  .orb2 {
+    width: 340px; height: 340px;
+    background: var(--gold);
+    bottom: 20px; right: -80px;
+    animation: orbDrift2 13s ease-in-out infinite;
+  }
+  .orb3 {
+    width: 280px; height: 280px;
+    background: var(--rose-light);
+    top: 30%; left: 60%;
+    animation: orbDrift3 9s ease-in-out infinite;
+  }
 
-  @keyframes float {
-    0%, 100% { transform: translateY(0) scale(1); }
-    50% { transform: translateY(-30px) scale(1.05); }
+  @keyframes orbDrift1 {
+    0%   { transform: translate(0, 0) scale(1); opacity: 0.25; }
+    33%  { transform: translate(70px, -60px) scale(1.15); opacity: 0.35; }
+    66%  { transform: translate(-40px, 50px) scale(0.9); opacity: 0.18; }
+    100% { transform: translate(0, 0) scale(1); opacity: 0.25; }
+  }
+  @keyframes orbDrift2 {
+    0%   { transform: translate(0, 0) scale(1); opacity: 0.22; }
+    40%  { transform: translate(-80px, -50px) scale(1.2); opacity: 0.32; }
+    75%  { transform: translate(50px, 30px) scale(0.85); opacity: 0.15; }
+    100% { transform: translate(0, 0) scale(1); opacity: 0.22; }
+  }
+  @keyframes orbDrift3 {
+    0%   { transform: translate(0, 0) scale(1); opacity: 0.22; }
+    50%  { transform: translate(-60px, 70px) scale(1.3); opacity: 0.32; }
+    100% { transform: translate(0, 0) scale(1); opacity: 0.22; }
+  }
+
+  /* ── FLOATING HEARTS ── */
+  .hearts-canvas {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+  }
+
+  .fheart {
+    position: absolute;
+    bottom: -40px;
+    font-size: 1rem;
+    opacity: 0;
+    animation: riseHeart linear infinite;
+    filter: blur(0.3px);
+  }
+
+  @keyframes riseHeart {
+    0%   { transform: translateY(0) translateX(0) scale(0.6) rotate(-10deg); opacity: 0; }
+    8%   { opacity: 0.35; }
+    70%  { opacity: 0.18; }
+    100% { transform: translateY(-110vh) translateX(var(--drift)) scale(1.3) rotate(20deg); opacity: 0; }
   }
 
   .hero-logo {
@@ -622,8 +790,161 @@
     50% { box-shadow: 0 0 0 6px rgba(232,41,74,0); }
   }
 
+  /* ── ONLINE USERS BAR ── */
+  .online-users-bar {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.14);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 10px 20px 10px 14px;
+    border-radius: 50px;
+    margin-bottom: 32px;
+    animation: fadeDown 0.75s 0.05s ease both;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.25);
+  }
+
+  .online-avatars {
+    display: flex;
+    align-items: center;
+  }
+
+  .av {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 2.5px solid rgba(26,10,15,0.85);
+    margin-left: -10px;
+    box-shadow: 0 2px 8px rgba(232,41,74,0.35);
+    transition: transform 0.2s;
+    flex-shrink: 0;
+    overflow: hidden;
+  }
+
+  .av:first-child { margin-left: 0; }
+  .av:hover { transform: translateY(-3px) scale(1.1); z-index: 1; }
+
+  .online-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1.15;
+  }
+
+  .online-count {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.02em;
+  }
+
+  .online-label {
+    font-size: 0.68rem;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+
+  .online-live {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: #4ade80;
+    background: rgba(74,222,128,0.1);
+    border: 1px solid rgba(74,222,128,0.25);
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+
+  .live-dot {
+    width: 6px;
+    height: 6px;
+    background: #4ade80;
+    border-radius: 50%;
+    animation: livePulse 1.5s ease-in-out infinite;
+  }
+
+  @keyframes livePulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(74,222,128,0.6); opacity: 1; }
+    50% { box-shadow: 0 0 0 5px rgba(74,222,128,0); opacity: 0.7; }
+  }
+
   /* mobile */
   @media (max-width: 600px) {
     .trust-bar { gap: 20px; }
     .step-card { padding: 32px 24px; }
-  }</style><script>/*Here write your javascript code*/</script></html>
+    .online-users-bar { gap: 10px; padding: 9px 14px 9px 10px; }
+    .online-count { font-size: 0.95rem; }
+  }</style><script>
+  // Subtle fluctuation of online count to feel alive
+  (function() {
+    var base = 12351;
+    var el = document.getElementById('onlineCount');
+    function fmt(n) { return n.toLocaleString('de-DE'); }
+    function tick() {
+      var delta = Math.floor(Math.random() * 5) - 2;
+      base = Math.max(12200, Math.min(12500, base + delta));
+      el.textContent = fmt(base);
+      setTimeout(tick, 3000 + Math.random() * 4000);
+    }
+    setTimeout(tick, 5000);
+  })();
+
+  // Floating hearts background animation
+  (function() {
+    var canvas = document.getElementById('heartsCanvas');
+    var symbols = ['♥', '♡', '❤', '✦', '✧', '·'];
+    var colors  = [
+      'rgba(232,41,74,VAL)',
+      'rgba(255,107,133,VAL)',
+      'rgba(212,168,83,VAL)',
+      'rgba(255,180,190,VAL)'
+    ];
+
+    function spawn() {
+      var el = document.createElement('span');
+      el.className = 'fheart';
+
+      var sym   = symbols[Math.floor(Math.random() * symbols.length)];
+      var col   = colors[Math.floor(Math.random() * colors.length)];
+      var alpha = (0.35 + Math.random() * 0.5).toFixed(2);
+      var size  = 1.0 + Math.random() * 2.2;
+      var left  = Math.random() * 100;
+      var dur   = 10 + Math.random() * 12;
+      var delay = Math.random() * 4;
+      var drift = (Math.random() * 120 - 60).toFixed(0) + 'px';
+
+      el.textContent = sym;
+      el.style.cssText = [
+        'left:' + left + '%',
+        'font-size:' + size + 'rem',
+        'color:' + col.replace('VAL', alpha),
+        'animation-duration:' + dur + 's',
+        'animation-delay:' + delay + 's',
+        '--drift:' + drift
+      ].join(';');
+
+      canvas.appendChild(el);
+
+      // remove after one cycle to keep DOM clean
+      setTimeout(function() {
+        if (el.parentNode) el.parentNode.removeChild(el);
+      }, (dur + delay + 1) * 1000);
+    }
+
+    // initial burst
+    for (var i = 0; i < 30; i++) spawn();
+    // keep spawning
+    setInterval(spawn, 700);
+  })();
+</script></html>
